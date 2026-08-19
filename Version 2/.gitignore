@@ -1,0 +1,4 @@
+node_modules/
+.next/
+public/models/forecast/*
+!public/models/forecast/README.md
